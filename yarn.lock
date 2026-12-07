@@ -5329,11 +5329,11 @@ __metadata:
   linkType: hard
 
 "@tiptap/core@npm:^3.8.0, @tiptap/core@npm:^3.9.1":
-  version: 3.9.1
-  resolution: "@tiptap/core@npm:3.9.1"
+  version: 3.35.2
+  resolution: "@tiptap/core@npm:3.35.2"
   peerDependencies:
-    "@tiptap/pm": ^3.9.1
-  checksum: 10/d0a523644e3a08d3bfebfb97f72550315434a14fe24248cc625c70b4ef2dba81bfb3620127826c87b40674eb2f94909e0d2944af0544b9d94f3f9247b05f77ce
+    "@tiptap/pm": 3.35.2
+  checksum: 10/22bd39604b0697e86b8aa4683040b15dce657ae3bc65e3e0dc708e6721c3b53f4eaa1932768d19e7d41a031738d164564b41a14dc12af44ba12bffe08ae91474
   languageName: node
   linkType: hard
 
