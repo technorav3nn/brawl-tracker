@@ -646,7 +646,7 @@ __metadata:
     "@brawltracker/rnt-api": "workspace:*"
     "@brawltracker/supercell-api-utils": "workspace:*"
     "@brawltracker/supercell-id-api": "workspace:*"
-    "@cloudflare/workers-types": "npm:^4.20250410.0"
+    "@cloudflare/workers-types": "npm:^5.20261217.1"
     "@hebilicious/vue-query-nuxt": "npm:^0.3.0"
     "@iconify-json/heroicons": "npm:^1.2.2"
     "@iconify-json/lucide": "npm:^1.2.24"
@@ -808,10 +808,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@cloudflare/workers-types@npm:^4.20250410.0, @cloudflare/workers-types@npm:^4.20250529.0":
+"@cloudflare/workers-types@npm:^4.20250529.0":
   version: 4.20251014.0
   resolution: "@cloudflare/workers-types@npm:4.20251014.0"
   checksum: 10/92d4971b354d6997d37431e32f35a42503b60f12e84050612894b24bf2059bc630005aada61a71513a2c413945b52472ad72007176e3b18809a5f09c24b07279
+  languageName: node
+  linkType: hard
+
+"@cloudflare/workers-types@npm:^5.20261217.1":
+  version: 5.20261217.1
+  resolution: "@cloudflare/workers-types@npm:5.20261217.1"
+  checksum: 10/e6ddf82b48483076ab727c3148e2b691264e0d226d6af62c4f9d5490a28bef65c6a721321774aa7cef68842b72b7cf05eb499ad1557fa72fdf9022974d683d1c
   languageName: node
   linkType: hard
 
